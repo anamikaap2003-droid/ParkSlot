@@ -1,0 +1,8 @@
+streamlit>=1.40
+streamlit-folium>=0.22
+folium>=0.17
+pandas>=2.0
+Werkzeug>=3.0        # password hashing (scrypt)
+PyMySQL>=1.1         # only needed when DB_BACKEND=mysql
+cryptography>=42     # PyMySQL needs it for MySQL 8 caching_sha2_password logins
+pytest>=8

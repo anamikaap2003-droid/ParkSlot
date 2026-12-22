@@ -1,0 +1,20 @@
+[theme]
+base = "dark"
+primaryColor = "#FFC83D"
+backgroundColor = "#0E1620"
+secondaryBackgroundColor = "#152231"
+textColor = "#E9EEF4"
+linkColor = "#FFC83D"
+borderColor = "#2A3B50"
+font = "sans serif"
+
+[theme.sidebar]
+backgroundColor = "#0A111A"
+secondaryBackgroundColor = "#152231"
+
+[server]
+headless = true
+runOnSave = true
+
+[browser]
+gatherUsageStats = false

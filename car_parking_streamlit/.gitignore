@@ -1,0 +1,4 @@
+.streamlit/secrets.toml
+parking.db
+__pycache__/
+.pytest_cache/
